@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dean Ramokgopa — Software Engineering, Security & AI Orchestration</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">Northern Virginia (DMV) · BSc Computer Science · CompTIA Security+</p>
+        <h1>Dean Ramokgopa</h1>
+        <p class="subtitle">
+          Building reliable software, cloud/container security workflows, and human-in-the-loop AI orchestration tools.
+        </p>
+      </div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#proof">Proof Points</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="metrics-strip" aria-label="Key highlights">
+      <div class="metric-card">
+        <span class="metric-value">BSc CS + Security+</span>
+        <span class="metric-label">ML &amp; AI specialization + certified security baseline</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-value">3 MCP Servers</span>
+        <span class="metric-label">Host health, SBOM/CVE scanning, and DMV job pipeline</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-value">Ubuntu · Docker · OCI</span>
+        <span class="metric-label">Cloud orchestration, SQLite state, and Git workflows</span>
+      </div>
+    </section>
+
+    <section id="proof" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected Work</p>
+          <h2>Scannable Proof Points</h2>
+        </div>
+        <div class="filter-group" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="security">Security &amp; MCP</button>
+          <button class="filter-btn" data-filter="engineering">Systems &amp; ML</button>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card" data-category="security">
+          <div class="card-top">
+            <span class="tag">MCP · OCI · Security</span>
+            <span class="meta">Ubuntu 24.04</span>
+          </div>
+          <h3>oci-orchestrator &amp; Security Scanner MCP</h3>
+          <p>
+            Built and deployed custom MCP servers (<code>oci-health-check</code> and <code>oci-sec-scanner</code>) on an Oracle Cloud Ubuntu host connected to Claude Desktop.
+          </p>
+          <ul class="proof-list">
+            <li>Automated container SBOM generation with <code>syft</code> and vulnerability checks with <code>grype</code>.</li>
+            <li>Exposed structured diagnostic and scanning tools with clear execution boundaries.</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="security">
+          <div class="card-top">
+            <span class="tag">Python · SQLite · MCP</span>
+            <span class="meta">DMV Focus</span>
+          </div>
+          <h3>Autonomous DMV Job &amp; Networking Pipeline</h3>
+          <p>
+            Engineered an ingestion, scoring, and audit pipeline (<code>job-pipeline</code>) across public ATS boards with SQLite persistence and scheduled collection.
+          </p>
+          <ul class="proof-list">
+            <li>Enforced strict location, role-level, and eligibility filters with full <code>rejection_audit</code> tracking.</li>
+            <li>Kept outreach drafting behind explicit human-in-the-loop review with zero auto-sending.</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="engineering">
+          <div class="card-top">
+            <span class="tag">Django · Docker · Linux</span>
+            <span class="meta">Cloud Deployment</span>
+          </div>
+          <h3>Containerized Web &amp; E-Learning Services</h3>
+          <p>
+            Packaged and deployed Python/Django applications using Docker and async servers on remote Linux cloud instances.
+          </p>
+          <ul class="proof-list">
+            <li>Separated local editing workflows from remote container and database execution.</li>
+            <li>Maintained reproducible environment setup and version-controlled deployments.</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="engineering">
+          <div class="card-top">
+            <span class="tag">Python · ML · Prototyping</span>
+            <span class="meta">BSc Capstone &amp; Labs</span>
+          </div>
+          <h3>Applied ML &amp; Multi-Modal Triage</h3>
+          <p>
+            Developed neural network classifiers and prototyped an AI-driven multi-modal triage assistant grounded in structured evaluation.
+          </p>
+          <ul class="proof-list">
+            <li>Used Python data/ML libraries (NumPy, Pandas, scikit-learn, TensorFlow/Keras) for repeatable experiments.</li>
+            <li>Focused on deterministic guardrails, clear outputs, and practical failure handling.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="stack" class="section">
+      <p class="eyebrow">Capabilities</p>
+      <h2>Core Stack</h2>
+      <div class="stack-grid">
+        <div class="stack-box">
+          <h3>Languages &amp; Frameworks</h3>
+          <p>Python, SQL, Django, HTML, CSS, JavaScript</p>
+        </div>
+        <div class="stack-box">
+          <h3>Cloud, OS &amp; Containers</h3>
+          <p>Ubuntu Linux, Docker, Oracle Cloud Infrastructure (OCI), Git, Cron/Systemd</p>
+        </div>
+        <div class="stack-box">
+          <h3>Security &amp; AI Tooling</h3>
+          <p>CompTIA Security+, MCP Servers, syft, grype, modelscan, LLM evaluation &amp; guardrails</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-card">
+      <div>
+        <p class="eyebrow">Get In Touch</p>
+        <h2>Open to Entry-Level Software Engineering, Security &amp; MLSecOps Roles</h2>
+        <p class="subtitle">
+          Based in Northern Virginia (DMV). Available for local and eligible US-remote roles.
+        </p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn primary" href="https://github.com/DeanRamsy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/deanramokgopa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Dean Ramokgopa · Static portfolio scaffold</span>
+      <button id="theme-toggle" class="btn ghost" type="button">Switch to Dark</button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
